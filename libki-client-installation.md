@@ -81,7 +81,7 @@ There are a number of ways to approach this. Some are reflective of the environm
        * I don't know what the delimiter is. I would try space, then comma.
     * _location_ - The value that will display in the location field for this client. Can be anything, including blank if you only have one location.
     * _password_ - The hashed (or encrypted?) password for bypassing the Libki login screen (this is very useful when the Libki server is not available, but will not help if you have _no_passwords_ enabled.
-    * _username_ - Mine is set to this, don't know what options there are: "Username or library card number"
+    * _username_ - Don't know what options there are for this. Mine is set to: _Username or library card number_
 
  * **labels**
     * _username_ - The text to display for the Username field.
