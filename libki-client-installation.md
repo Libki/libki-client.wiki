@@ -7,38 +7,38 @@ In order to use the libki client on Linux, you must compile it from source. If c
 
 ### Compilation:
 
-1. Install required packages.
+Install required packages.
 ```
 sudo apt-add-repository ppa:ubuntu-sdk-team/ppa
 sudo apt-get update
 sudo apt-get install git qtcreator qt5-default qttools5-dev-tools libqt5webkit5-dev libqt5script5 qt5script-dev 
 ```
 
-2. Download a copy of the libki client source. 
+Download a copy of the libki client source. 
 ```
 git clone https://github.com/Libki/libki-client.git
 ```
-3. Open Qt Creator, then select “Open File or Project” from the file menu.
-4. Select the “Libki.pro” file in the source folder you have just downloaded.
-5. Select “Build Project Libki” from the build menu. 
+* Open Qt Creator, then select “Open File or Project” from the file menu.
+* Select the “Libki.pro” file in the source folder you have just downloaded.
+* Select “Build Project Libki” from the build menu. 
 
 ### Installation:
 
-6. Copy the “libkiclient” file from the debug folder that was created in the same directory as the libkiclient source folder to your home directory.
+* Copy the “libkiclient” file from the debug folder that was created in the same directory as the libkiclient source folder to your home directory.
 
-7. Copy the libki client /usr/local/bin
+* Copy the libki client /usr/local/bin
 ```
 sudo cp libkiclient /usr/local/bin
 ```
-8. Make the file executable.
+* Make the file executable.
 ```
 sudo chmod +x /usr/local/bin/libkiclient
 ```
-9. Copy the settings file. 
+* Copy the settings file. 
 ```
 cp libki-client/example.ini .config/Libki.ini
 ```
-10. Set it up to your liking. If you wish to use another text editor than nano, open the file manually. It's location is _.config/Libki.ini_.
+* Set it up to your liking. If you wish to use another text editor than nano, open the file manually. It's location is _.config/Libki.ini_.
 ```
 nano .config/Libki.ini
 ```
