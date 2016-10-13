@@ -68,7 +68,7 @@ There are a number of ways to approach this. Some are reflective of the environm
 11. You should have a working client!
 12. Login to Windows, and you should see the Libki login page come up. Login to test. (You will need to have created a user already on the Libki server, using the administration pages!)
 
-* NOTE: In order to change the computer name and/or location to a name containing non-ASCII characters (i.e. å, ä, ö or similar), you need to open the .ini file and save it with UTF-8 encoding.
+* NOTE: In order to change the computer name and/or location to a name containing non-ASCII characters (i.e. å, ä, ö or similar), you need to open the .ini file and save it with UTF-8 encoding. It's located in _%AppData%\Libki\_.
 
 Libki should start automatically on boot.
 
