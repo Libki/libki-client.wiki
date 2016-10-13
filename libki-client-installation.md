@@ -79,8 +79,6 @@ There are a number of ways to approach this. Some are reflective of the environm
 11. You should have a working client!
 12. Login to Windows, and you should see the Libki login page come up. Login to test. (You will need to have created a user already on the Libki server, using the administration pages!)
 
-* NOTE: In order to change the computer name and/or location to a name containing non-ASCII characters (i.e. å, ä, ö or similar), you need to open the .ini file and save it with UTF-8 encoding. It's located in _%AppData%\Libki\_.
-
 Libki should start automatically on boot.
 
 NOTE: The administration pages can be accessed by adding _/administration_ to the Libki server URL, so you would have something like this:
@@ -90,7 +88,7 @@ NOTE: The administration pages can be accessed by adding _/administration_ to th
 ...where _192.168.1.10_ is the IP address of your libki server.
 
 ## Program Options
-There are more options available by editing the file _C:\ProgramData\Libki\Libki Kiosk Management System.ini_ (NOTE: _C:\ProgramData_ is a hidden system folder) as administrator.
+There are more options available by editing the file _C:\ProgramData\Libki\Libki Kiosk Management System.ini_ (NOTE: _C:\ProgramData_ is a hidden system folder) as administrator. It's easy accessed by typing in %AppData% in the directory bar in Explorer.
 
 * The _host_ IP seems to need to be in double quotes
 * The _port_ should be _3000_
@@ -115,6 +113,7 @@ There are more options available by editing the file _C:\ProgramData\Libki\Libki
   * _username_ - The text to display for the Username field.
   * _password_ - The text to display for the Password field.
 
+* Save the file with UTF-8 encoding if you're using non-ASCII characters (i.e. å, ä, ö or another character outside a-z).
 
 *By Christopher Vella*
 *Commissioned by "Calyx":http://www.calyx.net.au*
