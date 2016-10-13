@@ -1,49 +1,60 @@
 # Libki Kiosk Management System Client
 ## [ Linux ]
 
-In order to use the libki client on Linux, you must compile it from source. This is a novice friendly method of doing that. It may not be the most efficient way! If created on a 64bit machine, it will not work with a 32bit machine and vice versa.
+* NOTE: To have an operational client, you must have a working libki server setup and its details.
+
+In order to use the libki client on Linux, you must compile it from source. If created on a 64bit machine, it will not work with a 32bit machine and vice versa.
 
 ### Compilation:
 
-1. Download a copy of the libki client source. Either use git: “git clone https://bitbucket.org/libki-kms/libki-client.git”. If you don't feel comfortable doing that, you can also grab a zip file from the overview page.
-2. Install a program called “qt creator”. It should be available in your distributions repository.
-3. Open qt creator, then select “Open File or Project” from the file menu.
+1. Install required packages.
+```
+sudo apt-add-repository ppa:ubuntu-sdk-team/ppa
+sudo apt-get update
+sudo apt-get install git qtcreator qt5-default qttools5-dev-tools libqt5webkit5-dev libqt5script5 qt5script-dev 
+```
+
+2. Download a copy of the libki client source. 
+```
+git clone https://github.com/Libki/libki-client.git
+```
+3. Open Qt Creator, then select “Open File or Project” from the file menu.
 4. Select the “Libki.pro” file in the source folder you have just downloaded.
-5. Select “Build Project Libki” from the build menu.
-6. Copy the “libkiclient” file from the debug folder that was created in the same directory as the libkiclient source folder. With this file you can progress to the installation. 
+5. Select “Build Project Libki” from the build menu. 
 
-### Installation: 
+### Installation:
 
-* NOTE: To have an operational client, you must have a working libki server setup and its details.
+6. Copy the “libkiclient” file from the debug folder that was created in the same directory as the libkiclient source folder to your home directory.
 
 1. Copy the libki client /usr/local/bin
-2. Make the file executable: “chmod +x /usr/local/bin/libkiclient”.
-3. Install the required packages:
-* Ubuntu/Debian: 
-1. sudo apt-add-repository ppa:ubuntu-sdk-team/ppa
-2. sudo apt-get update
-3. qt5-default qttools5-dev-tools libqt5webkit5-dev libqt5script5
-
-* NOTE: These may not be all the required packages. Remember libki uses qt5 now.
-4. Create the Libki ini file and put it somewhere it can be read. This archive includes an example.ini file. Edit it and place it in one of the following areas:
-* $HOME/.config/Libki/Libki Kiosk Management System.ini 
-* $HOME/.config/Libki.ini
-* /etc/xdg/Libki/Libki Kiosk Management System.ini
-* /etc/xdg/Libki.ini
+```
+sudo cp libkiclient /usr/local/bin
+```
+2. Make the file executable.
+```
+sudo chmod +x /usr/local/bin/libkiclient
+```
+3. Copy the settings file. 
+```
+cp libki-client/example.ini .config/Libki.ini
+```
+4. Set it up to your liking. If you wish to use another text editor than nano, open the file manually. It's location is _.config/Libki.ini_.
+```
+nano .config/Libki.ini
+```
 
 * NOTE: Set no_passwords=1 to no_passwords=0 if you have password authentication.
 
 ### Starting on Login:
 
 There are a number of ways to approach this. Some are reflective of the environment libki is being run from.
-1. By adding Libki to the list of startup programs. This is dependent of your desktop environment.
-* XFCE: navigate to the system settings. Then select “Sessions and Startup”, “Application Autostart”. Press the “+” key, add the name, description and location of the libki client (“/usr/local/bin/libkiclient”).
-* [Unity](http://askubuntu.com/questions/48321/how-to-start-applications-at-startup-automatically)
-* [GNOME](http://gnomeshell.wordpress.com/2011/08/28/manage-the-startup-applications/)
-* MATE should be the same as GNOME shell.
-* [KDE](http://itg.chem.indiana.edu/inc/wiki/software/168.html)
-2. Set the program to run on login. One way is to create a .desktop file for the program in the autostart directory ($HOME/.config/autostart). 
-
+* By adding Libki to the list of startup programs. This is dependent of your desktop environment.
+  * XFCE: navigate to the system settings. Then select “Sessions and Startup”, “Application Autostart”. Press the “+” key, add the name, description and location of the libki client (“/usr/local/bin/libkiclient”).
+  * [Unity](http://askubuntu.com/questions/48321/how-to-start-applications-at-startup-automatically)
+  * [GNOME](http://gnomeshell.wordpress.com/2011/08/28/manage-the-startup-applications/)
+  * MATE should be the same as GNOME shell.
+  * [KDE](http://itg.chem.indiana.edu/inc/wiki/software/168.html)
+* Set the program to run on login. One way is to create a .desktop file for the program in the autostart directory ($HOME/.config/autostart). 
 
 ## [ Windows ]
 
