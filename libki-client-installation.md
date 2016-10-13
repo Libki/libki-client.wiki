@@ -26,19 +26,19 @@ git clone https://github.com/Libki/libki-client.git
 
 6. Copy the “libkiclient” file from the debug folder that was created in the same directory as the libkiclient source folder to your home directory.
 
-1. Copy the libki client /usr/local/bin
+7. Copy the libki client /usr/local/bin
 ```
 sudo cp libkiclient /usr/local/bin
 ```
-2. Make the file executable.
+8. Make the file executable.
 ```
 sudo chmod +x /usr/local/bin/libkiclient
 ```
-3. Copy the settings file. 
+9. Copy the settings file. 
 ```
 cp libki-client/example.ini .config/Libki.ini
 ```
-4. Set it up to your liking. If you wish to use another text editor than nano, open the file manually. It's location is _.config/Libki.ini_.
+10. Set it up to your liking. If you wish to use another text editor than nano, open the file manually. It's location is _.config/Libki.ini_.
 ```
 nano .config/Libki.ini
 ```
