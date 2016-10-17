@@ -11,7 +11,7 @@ Install required packages.
 ```
 sudo apt-add-repository ppa:ubuntu-sdk-team/ppa
 sudo apt-get update
-sudo apt-get install git qtcreator qt5-default qttools5-dev-tools libqt5webkit5-dev libqt5script5 qt5script-dev 
+sudo apt-get install git qtcreator qt5-default qttools5-dev-tools libqt5webkit5-dev libqt5script5 qtscript5-dev 
 ```
 
 Download a copy of the libki client source. 
