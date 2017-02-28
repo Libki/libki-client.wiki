@@ -4,7 +4,9 @@ When running the Libki client on a Windows machine, it's possible to bypass it d
 
 When a user logs on in Windows, userinit.exe is called. It runs logon scripts, reestablishes network connections and finally starts explorer.exe - Windows' desktop environment (Actually, explorer.exe only starts the desktop environment the first time it runs - if the desktop environment is already running, it launches the familiar file explorer). This takes a bit of time, and nothing else will run until this is all set up.
 
-This is set in the registry, so fire up the registry editor and browse down to `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon`. Here's a value named `userinit`, which should contain `C:\Windows\system32\userinit.exe`. We're going to change that so Libki can run before userinit.exe runs. Open the userinit value and enter the path to the libki executable before C:\Windows\system32\userinit.exe. 
+This is set in the registry, so fire up the registry editor and browse down to 
+`HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon`. 
+Here's a value named `userinit`, which should contain `C:\Windows\system32\userinit.exe`. We're going to change that so Libki can run before userinit.exe runs. Open the userinit value and enter the path to the libki executable before C:\Windows\system32\userinit.exe. 
 
 **XXX I'm writing this from the top of my head and don't have access to a Windows machine running Libki, so it'd be great if someone could double-check the path!**
 
