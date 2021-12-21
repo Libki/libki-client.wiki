@@ -1,5 +1,3 @@
-# Libki client troubleshooting
-
 ## The Libki client is slow to load on startup. Patrons can open a browser window before the client loads.
 
 Windows 10 by default has a 10 second startup delay. How can disable this by following the directions here: https://www.howtogeek.com/403162/how-to-disable-the-windows-10-startup-delay/
