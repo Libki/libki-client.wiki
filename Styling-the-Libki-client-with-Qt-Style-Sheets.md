@@ -1,0 +1,15 @@
+The Libki server can send custom Qt Style Sheets to the client. The styles can be set in Settings > Advanced settings > Client style sheet
+
+## Change the login screen font sizes
+```
+QLabel#headerLabel { font-size: 36px }
+QLabel#usernameLabel { font-size: 36px }
+QLabel#passwordLabel { font-size: 36px }
+QLabel#messageLabel { font-size: 36px }
+QLabel#reservedLabel { font-size: 36px }
+```
+
+## Change the background color
+```
+LoginWindow, QWebView { background-color: green }
+```
