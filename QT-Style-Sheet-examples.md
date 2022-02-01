@@ -1,4 +1,4 @@
-##Change the size of labels on the login screen
+## Change the size of labels on the login screen
 
 ```
 QLabel#headerLabel { font-size: 36px }
