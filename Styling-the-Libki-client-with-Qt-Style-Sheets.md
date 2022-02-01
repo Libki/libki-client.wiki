@@ -7,6 +7,8 @@ QLabel#usernameLabel { font-size: 36px }
 QLabel#passwordLabel { font-size: 36px }
 QLabel#messageLabel { font-size: 36px }
 QLabel#reservedLabel { font-size: 36px }
+QLineEdit#usernameField {font-size: 24px; font-weight: bold }
+QLineEdit#passwordField {font-size: 24px; font-weight: bold }
 ```
 
 ## Change the background color
