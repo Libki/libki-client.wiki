@@ -1,1 +1,1 @@
-[[Styling the Libki client with Qt Style Sheets|qt-style-sheets]]
+[[Styling the Libki client with Qt Style Sheets|Styling-the-Libki-client-with-Qt-Style-Sheets]]
