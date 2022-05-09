@@ -11,7 +11,12 @@ QLineEdit#usernameField {font-size: 24px; font-weight: bold }
 QLineEdit#passwordField {font-size: 24px; font-weight: bold }
 ```
 
-## Change the background color
+## Change the login screen background color
 ```
 LoginWindow, QWebView { background-color: green }
+```
+
+## Change session locked screen background color
+```
+SessionLockedWindow, logoWebView { background-color: green }
 ```
