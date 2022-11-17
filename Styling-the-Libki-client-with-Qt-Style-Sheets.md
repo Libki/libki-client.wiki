@@ -27,7 +27,10 @@ QLabel#headerLabel {
         qproperty-text: ""
 }
 ```
+
 ## Change label "Internet Kiosk" to something else
+```
 QLabel#headerLabel {
         qproperty-text: "Something Else"
 }
+```
