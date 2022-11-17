@@ -20,3 +20,14 @@ LoginWindow, QWebView { background-color: green }
 ```
 SessionLockedWindow, logoWebView { background-color: green }
 ```
+
+## Hide label "Internet Kiosk" from login screen
+```
+QLabel#headerLabel {
+        qproperty-text: ""
+}
+```
+## Change label "Internet Kiosk" to something else
+QLabel#headerLabel {
+        qproperty-text: "Something Else"
+}
