@@ -34,3 +34,10 @@ QLabel#headerLabel {
         qproperty-text: "Something Else"
 }
 ```
+
+## Make the error message text red
+```
+QLabel#errorLabel {
+    color: red;
+}
+```
