@@ -41,3 +41,12 @@ QLabel#errorLabel {
     color: red;
 }
 ```
+
+## Hide the "Cancel" button
+```
+QPushButton#cancelButton {
+    max-width: 0px;
+    max-height: 0px;
+    border: 0px;
+}
+```
