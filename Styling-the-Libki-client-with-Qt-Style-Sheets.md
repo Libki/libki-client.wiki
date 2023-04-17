@@ -24,8 +24,7 @@ SessionLockedWindow, logoWebView { background-color: green }
 ## Hide label "Internet Kiosk" from login screen
 ```
 QLabel#headerLabel {
-  font-size: 24px;
-  font-weight: bold;
+  qproperty-text: ""
 }
 ```
 
@@ -39,7 +38,8 @@ QLabel#headerLabel {
 ## Style the "Session Locked" label
 ```
 QLabel#sessionLockedLabel {
-  qproperty-text: ""
+  font-size: 24px;
+  font-weight: bold;
 }
 ```
 
