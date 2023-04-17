@@ -24,29 +24,37 @@ SessionLockedWindow, logoWebView { background-color: green }
 ## Hide label "Internet Kiosk" from login screen
 ```
 QLabel#headerLabel {
-        qproperty-text: ""
+  font-size: 24px;
+  font-weight: bold;
 }
 ```
 
 ## Change label "Internet Kiosk" to something else
 ```
 QLabel#headerLabel {
-        qproperty-text: "Something Else"
+  qproperty-text: "Something Else"
+}
+```
+
+## Style the "Session Locked" label
+```
+QLabel#sessionLockedLabel {
+  qproperty-text: ""
 }
 ```
 
 ## Make the error message text red
 ```
 QLabel#errorLabel {
-    color: red;
+  color: red;
 }
 ```
 
 ## Hide the "Cancel" button
 ```
 QPushButton#cancelButton {
-    max-width: 0px;
-    max-height: 0px;
-    border: 0px;
+  max-width: 0px;
+  max-height: 0px;
+  border: 0px;
 }
 ```
