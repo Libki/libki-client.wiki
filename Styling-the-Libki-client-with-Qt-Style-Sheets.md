@@ -1,4 +1,4 @@
-The Libki server can send custom Qt Style Sheets to the client. The styles can be set in Settings > Advanced settings > Client style sheet
+The Libki server can send custom [Qt Style Sheets](https://doc.qt.io/qt-5/stylesheet-reference.html) to the client. The styles can be set in Settings > Advanced settings > Client style sheet
 
 ## Change the login screen font sizes
 ```
